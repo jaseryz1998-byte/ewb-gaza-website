@@ -1,0 +1,29 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+content:
+  - name: projects
+    label: Projects and interventions
+    type: file
+    path: content/projects.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Project title (English)
+        type: string
+      - name: title_ar
+        label: Project title (Arabic)
+        type: string
+      - name: category
+        label: Category
+        type: string
+      - name: summary
+        label: Summary (English)
+        type: text
+      - name: summary_ar
+        label: Summary (Arabic)
+        type: text
+      - name: published
+        label: Publish on website
+        type: boolean
